@@ -6,7 +6,7 @@ Here's the quick download guide:
 [Server] downloads are for anyone hosting their own multiplayer server.  
 
 [Install] downloads are for installing the game from scratch. If you have never played before, use this version.  
-[Update] downloads are for updating from a *previous* version. Only use this if you have an old version installed already.  
+[Update] downloads are for updating from the *previous* version. Only use this if you have an old version installed already.  
 
 ### You can find the most recent download [>>> Here <<<](https://github.com/zedekblue/LPlusFTB/releases)
 
@@ -27,6 +27,8 @@ Step 6. Merge all other folders
 
 
 ## Updating Guide
+
+Make sure you're on the previous version! If you're updating from an even older version, you'll need to use the [Install] download, but still follow these steps.
 
 Step 1. Download the latest [Update] release
 
